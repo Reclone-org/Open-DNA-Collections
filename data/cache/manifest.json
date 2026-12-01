@@ -2,33 +2,33 @@
   "schema_version": "1.0.0",
   "source_repo": "Reclone-org/Open-DNA-Collections",
   "source_branch": "main",
-  "source_commit": "2e5835b84400824f6c7ec43a94ab55eb767006c3",
-  "generated_at": "2026-11-30T15:22:56.525756+00:00",
+  "source_commit": "470f269dd453186e932c790f74afed34fa3c4b23",
+  "generated_at": "2026-12-01T22:34:47.605542+00:00",
   "files": [
     {
       "path": "data/cache/main.parquet",
       "size_bytes": 15940,
-      "sha256": "7c639624da6c20495a7588c17a64805d4563eb7c08bebc01714be177306af0bc"
+      "sha256": "733cf7a1d030999ab6bcaeef389b84255bdd616f8936b326dc14f1cfd71b53c8"
     },
     {
       "path": "data/cache/platemaps.parquet",
       "size_bytes": 22351,
-      "sha256": "de844c058acd0b4a9e028d958adda6eea0cac0dd6824cc617147fc458d426253"
+      "sha256": "e0545661f9e29b546269d9280cc0e1ea391ff7af64f79a2776f27eedcea2ce59"
     },
     {
       "path": "data/cache/platemap_lookup_odc.parquet",
       "size_bytes": 8672,
-      "sha256": "d36e574b237224887c6de68f3da62509fdfd14b79575596a50065742facefd37"
+      "sha256": "2bd6229bafa80a152126823f506e9a5e72ba33034815de8e820503b6b8c6b17b"
     },
     {
       "path": "data/cache/platemap_lookup_bbf.parquet",
       "size_bytes": 9073,
-      "sha256": "92b3bfe1e39e313e29ce66c883fa40a247ee252498a18ae89ca381a99376db16"
+      "sha256": "34ea07c19dd06bfda17741bba20096d690fc0cc6f65c4d402dce7098dfec1d21"
     },
     {
       "path": "data/cache/genbank_index.parquet",
       "size_bytes": 73259,
-      "sha256": "b4962c65a2a273db6835385da52da004e2c22b5eebe667ed9bf95fbaab880c79"
+      "sha256": "931607685e14a3366bbe67756af57b2040b2d46e8ed5e00b732d958642e2223d"
     },
     {
       "path": "data/cache/blast_local_sequences.fasta",
