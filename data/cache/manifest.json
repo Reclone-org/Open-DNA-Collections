@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "source_repo": "Reclone-org/Open-DNA-Collections",
   "source_branch": "main",
-  "source_commit": "67a71d04397aec5560462596afc0e960e1a28cf5",
-  "generated_at": "2026-12-12T19:36:15.895325+00:00",
+  "source_commit": "e60d5be513857dfe295243c4f5a8387a40c1b7ad",
+  "generated_at": "2026-12-13T19:01:39.456527+00:00",
   "files": [
     {
       "path": "data/cache/main.parquet",
